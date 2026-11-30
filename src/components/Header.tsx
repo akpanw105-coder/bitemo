@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ShoppingBag, MapPin, Sparkles, Clock, ShieldCheck } from "lucide-react";
+import { ShoppingBag } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { formatNaira } from "@/lib/utils";
 
@@ -40,27 +40,6 @@ export function Header({
               </span>
             </div>
           </Link>
-
-          {/* Desktop Kitchen Status Pill */}
-          <div className="hidden lg:flex items-center gap-2 pl-4 border-l border-espresso-soft/80 text-xs text-on-espresso-soft">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-success-container/90 px-2.5 py-1 text-on-success-container font-label font-semibold">
-              <span className="h-2 w-2 rounded-full bg-success animate-pulse" aria-hidden="true" />
-              <span>Fresh Batch Ready</span>
-            </span>
-            <span className="flex items-center gap-1 text-[11px] text-[#E6DCD2]">
-              <Clock className="w-3.5 h-3.5 text-light-primary" />
-              <span>25–35 min dispatch</span>
-            </span>
-          </div>
-        </div>
-
-        {/* Desktop Quick Trust & Delivery Pill */}
-        <div className="hidden md:flex items-center gap-4 text-xs">
-          <div className="flex items-center gap-1.5 text-on-espresso-soft bg-espresso-soft/60 px-3 py-1.5 rounded-lg border border-espresso-soft">
-            <MapPin className="w-3.5 h-3.5 text-light-primary" />
-            <span className="font-medium text-white">Delivering across Lagos</span>
-            <span className="text-[10px] text-[#FED8CA]">• Mainland & Island</span>
-          </div>
         </div>
 
         {/* Cart Trigger Button */}

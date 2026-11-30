@@ -9,11 +9,6 @@ import { getTodayMeals } from "@/lib/supabase/api";
 import {
   Search,
   UtensilsCrossed,
-  Sparkles,
-  Flame,
-  Clock,
-  ShieldCheck,
-  CheckCircle2,
   SlidersHorizontal,
 } from "lucide-react";
 
@@ -102,16 +97,6 @@ export default function MenuHomePageClient({
           <div className="absolute -right-20 -top-20 w-80 h-80 bg-light-primary/20 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10 max-w-2xl flex flex-col gap-3">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 font-label text-xs font-semibold text-[#FED8CA] tracking-wide">
-                <Flame className="w-3.5 h-3.5 text-light-primary" />
-                <span>Wood-Fire Kitchen Active</span>
-              </span>
-              <span className="font-label text-xs text-white/70">
-                {todayDateStr} • Lagos Dispatch
-              </span>
-            </div>
-
             <h1 className="font-headline text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
               What are you eating today?
             </h1>
