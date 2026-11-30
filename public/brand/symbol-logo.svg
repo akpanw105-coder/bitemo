@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none" width="100%" height="100%">
+  <!-- BITEMO Standalone Brand Mark (Light Edition for universal dark headers) -->
+  <g id="b-mark" transform="translate(10, 10)">
+    <rect x="12" y="8" width="22" height="104" rx="5" fill="#FDF9F4"/>
+    <path d="M 32 8 H 74 C 98 8 114 22 114 44 C 114 62 98 70 74 70 H 32 V 8 Z" fill="#FDF9F4"/>
+    <path d="M 38 22 H 72 C 86 22 94 30 94 44 C 94 54 86 60 72 60 H 38 V 22 Z" fill="#2C1810"/>
+    <path d="M 32 62 H 80 C 104 62 120 78 120 98 C 120 114 100 112 78 112 H 32 V 62 Z" fill="#FDF9F4"/>
+    <path d="M 38 76 H 76 C 88 76 98 84 98 98 C 98 104 88 102 76 102 H 38 V 76 Z" fill="#2C1810"/>
+    <path d="M 76 18 C 87 27 87 37 76 46 C 68 37 68 27 76 18 Z" fill="#FE7952"/>
+    <path d="M 80 84 C 93 90 93 100 80 106 C 72 100 72 90 80 84 Z" fill="#FE7952"/>
+  </g>
+</svg>

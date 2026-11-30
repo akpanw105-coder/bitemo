@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" width="100%" height="100%">
+  <!-- High-Resolution App Icon in Squircle Container with Exact Brand Symbol -->
+  <defs>
+    <radialGradient id="appBg" cx="35%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#4A281B"/>
+      <stop offset="50%" stop-color="#2C1810"/>
+      <stop offset="100%" stop-color="#1A0D08"/>
+    </radialGradient>
+    <radialGradient id="steamGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FE7952"/>
+      <stop offset="100%" stop-color="#A53C00"/>
+    </radialGradient>
+    <filter id="markShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle Base with 22.37% iOS curve (114px radius on 512px) -->
+  <rect width="512" height="512" rx="114" fill="url(#appBg)"/>
+  
+  <!-- Subtle Burnt Orange / Gold Rim Outline -->
+  <rect x="2" y="2" width="508" height="508" rx="112" stroke="#A53C00" stroke-width="3" stroke-opacity="0.5" fill="none"/>
+  <rect x="5" y="5" width="502" height="502" rx="109" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.12" fill="none"/>
+
+  <!-- Centered Iconic B Food Mark (Exact Proportions) -->
+  <g transform="translate(132, 116)" filter="url(#markShadow)">
+    <!-- Monolith Stem in Luminous Warm Cream -->
+    <rect x="18" y="16" width="38" height="248" rx="10" fill="#FDF9F4"/>
+    
+    <!-- Upper Loop / Cloche Contour -->
+    <path d="M 52 16 H 130 C 182 16 212 50 212 96 C 212 140 180 158 130 158 H 52 V 16 Z" fill="#FDF9F4"/>
+    <path d="M 66 48 H 124 C 154 48 172 68 172 96 C 172 120 154 130 124 130 H 66 V 48 Z" fill="#20110b"/>
+    
+    <!-- Lower Bowl Basin Loop -->
+    <path d="M 52 144 H 140 C 196 144 226 180 226 226 C 226 270 192 264 140 264 H 52 V 144 Z" fill="#FDF9F4"/>
+    <path d="M 66 172 H 132 C 160 172 180 192 180 226 C 180 248 160 240 132 240 H 66 V 172 Z" fill="#20110b"/>
+    
+    <!-- Appetite Steam & Savor Crescents in Vibrant Burnt Orange -->
+    <path d="M 136 38 C 158 60 158 82 136 104 C 120 82 120 60 136 38 Z" fill="url(#steamGlow)"/>
+    <path d="M 142 192 C 170 210 170 234 142 250 C 126 234 126 210 142 192 Z" fill="url(#steamGlow)"/>
+  </g>
+</svg>

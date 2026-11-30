@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" width="100%" height="100%">
+  <!-- Favicon: Uses the EXACT BITEMO Brand Symbol with High Contrast Backdrop -->
+  <!-- Rich Espresso Squircle Container ensuring visibility across light and dark browser themes -->
+  <rect width="64" height="64" rx="14" fill="#2C1810"/>
+  <!-- Polished Burnt Orange Accent Rim -->
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="#A53C00" stroke-width="2" stroke-opacity="0.75" fill="none"/>
+  
+  <!-- The Exact BITEMO Symbol Scaled and Centered -->
+  <g transform="translate(10, 8) scale(0.42)">
+    <!-- Monolith Stem in Luminous Warm Cream -->
+    <rect x="12" y="8" width="22" height="104" rx="6" fill="#FDF9F4"/>
+    
+    <!-- Upper Loop -->
+    <path d="M 32 8 H 74 C 98 8 114 22 114 44 C 114 62 98 70 74 70 H 32 V 8 Z" fill="#FDF9F4"/>
+    <path d="M 38 22 H 72 C 86 22 94 30 94 44 C 94 54 86 60 72 60 H 38 V 22 Z" fill="#2C1810"/>
+    
+    <!-- Lower Bowl Loop -->
+    <path d="M 32 62 H 80 C 104 62 120 78 120 98 C 120 114 100 112 78 112 H 32 V 62 Z" fill="#FDF9F4"/>
+    <path d="M 38 76 H 76 C 88 76 98 84 98 98 C 98 104 88 102 76 102 H 38 V 76 Z" fill="#2C1810"/>
+    
+    <!-- Glowing Burnt Orange Steam Crescents -->
+    <path d="M 76 18 C 87 27 87 37 76 46 C 68 37 68 27 76 18 Z" fill="#FE7952"/>
+    <path d="M 80 84 C 93 90 93 100 80 106 C 72 100 72 90 80 84 Z" fill="#FE7952"/>
+  </g>
+</svg>

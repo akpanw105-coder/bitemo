@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #2C1810;
+  --color-on-espresso: #FDF9F4;
+  --color-espresso-soft: #422B22;
+  --color-on-espresso-soft: #FFEDE7;
+  --color-success: #1B6B3A;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D8F3E2;
+  --color-on-success-container: #0F4423;
+  --color-warning: #9A5B00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8C7;
+  --color-on-warning-container: #5C3500;
+  --color-whatsapp: #0F7A6C;
+  --color-on-whatsapp: #FFFFFF;
+  --color-light-primary: #A53C00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #C85218;
+  --color-light-on-primary-container: #060606;
+  --color-light-secondary: #74584E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FED8CA;
+  --color-light-on-secondary-container: #5A4137;
+  --color-light-tertiary: #005F9E;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0078C6;
+  --color-light-on-tertiary-container: #FDFCFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FDF9F4;
+  --color-light-on-background: #1C1C19;
+  --color-light-surface: #FDF9F4;
+  --color-light-surface-dim: #DDD9D5;
+  --color-light-surface-bright: #FDF9F4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3EE;
+  --color-light-surface-container: #F1EDE8;
+  --color-light-surface-container-high: #EBE8E3;
+  --color-light-surface-container-highest: #E6E2DD;
+  --color-light-on-surface: #1C1C19;
+  --color-light-surface-variant: #FDDCD0;
+  --color-light-on-surface-variant: #584239;
+  --color-light-outline: #8C7168;
+  --color-light-outline-variant: #DFC0B4;
+
+  --font-display: var(--font-playfair), serif;
+  --font-headline: var(--font-playfair), serif;
+  --font-title: var(--font-afacad), sans-serif;
+  --font-body: var(--font-afacad), sans-serif;
+  --font-label: var(--font-afacad), sans-serif;
+  --font-mono: var(--font-source-code), monospace;
+}
+
+body {
+  background-color: var(--color-light-surface);
+  color: var(--color-light-on-surface);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}

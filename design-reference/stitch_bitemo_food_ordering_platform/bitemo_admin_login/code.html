@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BITEMO — Kitchen Admin Login</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'espresso': '#2C1810',
+        'on-espresso': '#FDF9F4',
+        'espresso-soft': '#422B22',
+        'on-espresso-soft': '#FFEDE7',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E2',
+        'on-success-container': '#0F4423',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#5C3500',
+        'whatsapp': '#0F7A6C',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#A53C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C85218',
+        'light-on-primary-container': '#060606',
+        'light-secondary': '#74584E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED8CA',
+        'light-on-secondary-container': '#5A4137',
+        'light-tertiary': '#005F9E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078C6',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FDDCD0',
+        'light-on-surface-variant': '#584239',
+        'light-outline': '#8C7168',
+        'light-outline-variant': '#DFC0B4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FFB598',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB598',
+        'dark-on-primary': '#591C00',
+        'dark-primary-container': '#C85218',
+        'dark-on-primary-container': '#060606',
+        'dark-secondary': '#E3BFB2',
+        'dark-on-secondary': '#422B22',
+        'dark-secondary-container': '#5D4339',
+        'dark-on-secondary-container': '#D4B1A4',
+        'dark-tertiary': '#9DCAFF',
+        'dark-on-tertiary': '#003257',
+        'dark-tertiary-container': '#3995E6',
+        'dark-on-tertiary-container': '#000610',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#584239',
+        'dark-on-surface-variant': '#DFC0B4',
+        'dark-outline': '#A78B80',
+        'dark-outline-variant': '#584239',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#A53C00',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Afacad Flux"', 'sans-serif'],
+        'label': ['"Afacad Flux"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Afacad+Flux:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col justify-center items-center px-6 py-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <main class="w-full max-w-md rounded-xl border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm">
+      <!-- Espresso Brand Header -->
+      <div class="bg-espresso px-8 py-7 text-on-espresso flex flex-col gap-2">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-light-primary text-light-on-primary font-headline text-title-lg" aria-hidden="true">B</span>
+          <span class="font-headline text-headline-sm text-on-espresso" data-design-text-token="headline-sm">BITEMO</span>
+        </div>
+        <h1 class="font-headline text-headline-md text-on-espresso pt-1" data-design-text-token="headline-md">Kitchen Admin Portal</h1>
+        <p class="font-body text-body-md text-on-espresso-soft" data-design-text-token="body-md">
+          Sign in to manage today&#39;s menu, plate counts, and kitchen availability.
+        </p>
+      </div>
+
+      <!-- Login Form -->
+      <form class="p-8 flex flex-col gap-5" onsubmit="event.preventDefault(); window.location.href=&#39;../admin-dashboard/AdminDashboard.html&#39;;">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-espresso" data-design-text-token="label-md">Staff email</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-[18px] text-light-on-surface-variant pointer-events-none" aria-hidden="true">mail</span>
+            <input type="email" required value="kitchen@bitemo.ng" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+        </label>
+
+        <!-- Password Field with Reveal -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-espresso" data-design-text-token="label-md">Password</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-[18px] text-light-on-surface-variant pointer-events-none" aria-hidden="true">lock</span>
+            <input id="admin-password" type="password" required value="bitemo-kitchen-2026" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-11 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            <button type="button" onclick="togglePassword()" aria-label="Show password" class="absolute right-3 text-light-on-surface-variant hover:text-espresso">
+              <span id="pw-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <div class="flex items-center justify-between">
+          <label class="inline-flex items-center gap-2 cursor-pointer">
+            <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Keep me signed in</span>
+          </label>
+          <a href="../menu-home/MenuHome.html" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">
+            View Customer Menu
+          </a>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-light-primary px-5 py-3 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Sign In to Kitchen Portal</span>
+        </button>
+      </form>
+    </main>
+
+  </div>
+
+  <script>
+    function togglePassword() {
+      const input = document.getElementById('admin-password');
+      const icon = document.getElementById('pw-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+  </script>
+
+
+</body></html>

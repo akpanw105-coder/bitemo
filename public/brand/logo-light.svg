@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" fill="none" width="100%" height="100%">
+  <!-- BITEMO Light Logo (For Dark Backgrounds like Espresso) -->
+  <g id="symbol">
+    <!-- Monolith Stem in Warm Cream -->
+    <rect x="16" y="10" width="22" height="100" rx="5" fill="#FDF9F4"/>
+    <!-- Upper Letterform Loop -->
+    <path d="M 34 10 H 76 C 98 10 114 24 114 44 C 114 62 98 70 76 70 H 34 V 10 Z" fill="#FDF9F4"/>
+    <path d="M 40 24 H 74 C 86 24 94 32 94 44 C 94 54 86 60 74 60 H 40 V 24 Z" fill="#2C1810"/>
+    <!-- Lower Bowl Basin Loop -->
+    <path d="M 34 62 H 82 C 104 62 120 78 120 96 C 120 112 102 110 80 110 H 34 V 62 Z" fill="#FDF9F4"/>
+    <path d="M 40 76 H 78 C 90 76 98 84 98 96 C 98 102 90 100 78 100 H 40 V 76 Z" fill="#2C1810"/>
+    <!-- Signature Steam / Bite Accent Arcs in Vibrant Burnt Orange -->
+    <path d="M 78 20 C 88 28 88 38 78 46 C 70 38 70 28 78 20 Z" fill="#FE7952"/>
+    <path d="M 82 82 C 94 88 94 98 82 104 C 74 98 74 88 82 82 Z" fill="#FABC4D"/>
+  </g>
+  <!-- Wordmark 'BITEMO' in Warm Cream -->
+  <text x="145" y="74" fill="#FDF9F4" font-family="'Playfair Display', 'Newsreader', Georgia, serif" font-size="52" font-weight="700" letter-spacing="-0.02em">BITEMO</text>
+  <!-- Subtitle Tag in Warm Golden Ochre -->
+  <text x="148" y="102" fill="#FABC4D" font-family="'Hanken Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.22em">LAGOS KITCHEN · NIGERIAN FOODS</text>
+</svg>

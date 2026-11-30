@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BITEMO — Checkout</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'espresso': '#2C1810',
+        'on-espresso': '#FDF9F4',
+        'espresso-soft': '#422B22',
+        'on-espresso-soft': '#FFEDE7',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E2',
+        'on-success-container': '#0F4423',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#5C3500',
+        'whatsapp': '#0F7A6C',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#A53C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C85218',
+        'light-on-primary-container': '#060606',
+        'light-secondary': '#74584E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED8CA',
+        'light-on-secondary-container': '#5A4137',
+        'light-tertiary': '#005F9E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078C6',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FDDCD0',
+        'light-on-surface-variant': '#584239',
+        'light-outline': '#8C7168',
+        'light-outline-variant': '#DFC0B4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FFB598',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB598',
+        'dark-on-primary': '#591C00',
+        'dark-primary-container': '#C85218',
+        'dark-on-primary-container': '#060606',
+        'dark-secondary': '#E3BFB2',
+        'dark-on-secondary': '#422B22',
+        'dark-secondary-container': '#5D4339',
+        'dark-on-secondary-container': '#D4B1A4',
+        'dark-tertiary': '#9DCAFF',
+        'dark-on-tertiary': '#003257',
+        'dark-tertiary-container': '#3995E6',
+        'dark-on-tertiary-container': '#000610',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#584239',
+        'dark-on-surface-variant': '#DFC0B4',
+        'dark-outline': '#A78B80',
+        'dark-outline-variant': '#584239',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#A53C00',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Afacad Flux"', 'sans-serif'],
+        'label': ['"Afacad Flux"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Afacad+Flux:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-3xl mx-auto" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Task Header -->
+    <header class="sticky top-0 z-30 bg-espresso text-on-espresso px-4 py-3.5 flex items-center justify-between border-b border-espresso-soft">
+      <div class="flex items-center gap-3">
+        <a href="../shopping-cart/ShoppingCart.html" aria-label="Back to cart" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-espresso-soft text-on-espresso hover:bg-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-sm text-on-espresso" data-design-text-token="headline-sm">Checkout</h1>
+      </div>
+      <span class="font-label text-label-sm text-on-espresso-soft" data-design-text-token="label-sm">WhatsApp Order</span>
+    </header>
+
+    <main class="flex-1 px-4 py-5 flex flex-col gap-6">
+
+      <!-- Delivery Details Form -->
+      <section aria-label="Customer delivery details" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 flex flex-col gap-4">
+        <h2 class="font-headline text-headline-sm text-espresso" data-design-text-token="headline-sm">Delivery Details</h2>
+
+        <form id="checkout-form" class="flex flex-col gap-4" onsubmit="handleWhatsAppOrder(event)">
+          <!-- COMPONENT: input-field-text -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-espresso" data-design-text-token="label-md">Full name</span>
+            <input id="cust-name" type="text" required placeholder="e.g. Chinedu Okafor" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+
+          <!-- Phone Number -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="tel" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-espresso" data-design-text-token="label-md">Phone number (WhatsApp)</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3.5 text-[18px] text-light-on-surface-variant pointer-events-none" aria-hidden="true">call</span>
+              <input id="cust-phone" type="tel" inputmode="numeric" required placeholder="0803 123 4567" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </div>
+          </label>
+
+          <!-- Delivery Address / Location -->
+          <div class="flex flex-col gap-1">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-espresso" data-design-text-token="label-md">Delivery address / location</span>
+              <input id="cust-address" type="text" required placeholder="House 14, Admiralty Way, Lekki Phase 1" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Include estate gate code or nearby landmark.</span>
+          </div>
+
+          <!-- Optional Order Instructions -->
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-espresso" data-design-text-token="label-md">Order instructions (optional)</span>
+            <textarea id="cust-notes" rows="2" placeholder="Extra pepper, no onions on the suya, call on arrival..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></textarea>
+          </label>
+        </form>
+      </section>
+
+      <!-- Complete Order Summary -->
+      <!-- COMPONENT: card-elevated -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" aria-label="Complete order summary" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-2.5">
+          <h2 class="font-headline text-headline-sm text-espresso" data-design-text-token="headline-sm">Order Summary</h2>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2 items</span>
+        </div>
+
+        <ul class="flex flex-col gap-2.5">
+          <li class="flex items-center justify-between gap-2">
+            <span class="font-body text-body-md text-espresso" data-design-text-token="body-md">1x Party Jollof &amp; Chicken</span>
+            <span class="font-mono text-body-md tabular-nums text-espresso" data-design-text-token="body-md">₦5,500</span>
+          </li>
+          <li class="flex items-center justify-between gap-2">
+            <span class="font-body text-body-md text-espresso" data-design-text-token="body-md">1x Beef Suya Skewers</span>
+            <span class="font-mono text-body-md tabular-nums text-espresso" data-design-text-token="body-md">₦4,200</span>
+          </li>
+        </ul>
+
+        <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Subtotal</span>
+            <span class="font-mono text-body-md tabular-nums text-espresso" data-design-text-token="body-md">₦9,700</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Delivery Fee</span>
+            <span class="font-mono text-body-md tabular-nums text-espresso" data-design-text-token="body-md">₦1,500</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between">
+            <span class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Total Amount</span>
+            <span class="font-mono text-headline-sm tabular-nums text-light-primary" data-design-text-token="headline-sm">₦11,200</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prominent Proceed to WhatsApp Button -->
+      <div class="flex flex-col gap-2.5 pb-4">
+        <button type="submit" form="checkout-form" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="whatsapp" class="w-full inline-flex items-center justify-center gap-2.5 rounded-md bg-whatsapp px-5 py-4 text-on-whatsapp transition-colors duration-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2 active:scale-[0.99]">
+          <svg class="h-5 w-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.766-.891.969-1.203.203-.313.406-.25.688-.156.281.094 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"></path>
+          </svg>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Proceed to WhatsApp</span>
+        </button>
+        <p class="text-center font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          Your order summary opens directly in WhatsApp to confirm payment &amp; dispatch.
+        </p>
+      </div>
+
+      <!-- Confirmation Toast Preview -->
+      <div id="whatsapp-preview" class="hidden rounded-lg border border-success bg-success-container p-4 text-on-success-container flex-col gap-1">
+        <span class="font-label text-label-md" data-design-text-token="label-md">WhatsApp Order Message Ready</span>
+        <p id="whatsapp-msg-text" class="font-body text-body-sm" data-design-text-token="body-sm"></p>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    function handleWhatsAppOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim() || 'Guest';
+      const phone = document.getElementById('cust-phone').value.trim() || '0803 123 4567';
+      const addr = document.getElementById('cust-address').value.trim() || 'Lekki Phase 1';
+      const notes = document.getElementById('cust-notes').value.trim();
+
+      const preview = document.getElementById('whatsapp-preview');
+      const msgText = document.getElementById('whatsapp-msg-text');
+      msgText.textContent = `Hi BITEMO! Order for ${name} (${phone}) — 1x Party Jollof & Chicken, 1x Beef Suya Skewers. Total: ₦11,200. Deliver to: ${addr}${notes ? ' | Note: ' + notes : ''}`;
+      preview.classList.remove('hidden');
+      preview.classList.add('flex');
+    }
+  </script>
+
+
+</body></html>

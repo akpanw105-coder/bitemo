@@ -1,0 +1,509 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BITEMO — Today&#39;s Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'espresso': '#2C1810',
+        'on-espresso': '#FDF9F4',
+        'espresso-soft': '#422B22',
+        'on-espresso-soft': '#FFEDE7',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E2',
+        'on-success-container': '#0F4423',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#5C3500',
+        'whatsapp': '#0F7A6C',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#A53C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C85218',
+        'light-on-primary-container': '#060606',
+        'light-secondary': '#74584E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED8CA',
+        'light-on-secondary-container': '#5A4137',
+        'light-tertiary': '#005F9E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078C6',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FDDCD0',
+        'light-on-surface-variant': '#584239',
+        'light-outline': '#8C7168',
+        'light-outline-variant': '#DFC0B4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FFB598',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB598',
+        'dark-on-primary': '#591C00',
+        'dark-primary-container': '#C85218',
+        'dark-on-primary-container': '#060606',
+        'dark-secondary': '#E3BFB2',
+        'dark-on-secondary': '#422B22',
+        'dark-secondary-container': '#5D4339',
+        'dark-on-secondary-container': '#D4B1A4',
+        'dark-tertiary': '#9DCAFF',
+        'dark-on-tertiary': '#003257',
+        'dark-tertiary-container': '#3995E6',
+        'dark-on-tertiary-container': '#000610',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#584239',
+        'dark-on-surface-variant': '#DFC0B4',
+        'dark-outline': '#A78B80',
+        'dark-outline-variant': '#584239',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#A53C00',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Afacad Flux"', 'sans-serif'],
+        'label': ['"Afacad Flux"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Afacad+Flux:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-5xl mx-auto pb-28" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Espresso Brand Header -->
+    <header class="sticky top-0 z-30 bg-espresso text-on-espresso px-4 py-3.5 flex items-center justify-between border-b border-espresso-soft">
+      <a href="#top" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-light-primary text-light-on-primary font-headline text-title-lg" aria-hidden="true">B</span>
+        <span class="font-headline text-headline-sm tracking-tight text-on-espresso" data-design-text-token="headline-sm">BITEMO</span>
+      </a>
+
+      <div class="flex items-center gap-2">
+        <a href="../shopping-cart/ShoppingCart.html" aria-label="Open shopping cart" class="relative inline-flex items-center gap-2 rounded-full bg-espresso-soft px-3.5 py-2 text-on-espresso transition-colors duration-state-change hover:bg-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-md tabular-nums" id="header-cart-count" data-design-text-token="label-md">2</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Direct-to-Menu Welcome & Live Availability Strip -->
+    <main id="top" class="flex-1 px-4 pt-5 flex flex-col gap-5">
+      <section aria-label="Today&#39;s kitchen status" class="flex flex-col gap-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sunday, Nov 29 · Lagos Kitchen</span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-success-container px-2.5 py-1 text-on-success-container">
+            <span class="h-2 w-2 rounded-full bg-success" aria-hidden="true"></span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Fresh Batch Ready</span>
+          </span>
+        </div>
+        <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-espresso text-balance" data-design-text-token="headline-lg-mobile">
+          What are you eating today?
+        </h1>
+      </section>
+
+      <!-- Search Meals -->
+      <section aria-label="Search and filter meals" class="flex flex-col gap-3">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Search meals</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-[20px] text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+            <input id="meal-search" type="search" placeholder="Search jollof, suya, egusi, pepper soup..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:bg-light-surface-container-lowest focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+        </label>
+
+        <!-- Category Filter Chips -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Meal categories">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" data-category="all" class="category-chip shrink-0 inline-flex items-center gap-1.5 rounded-full bg-espresso px-4 py-2 text-on-espresso transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">All Meals</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-category="rice" class="category-chip shrink-0 inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-espresso transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Rice &amp; Swallows</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-category="grills" class="category-chip shrink-0 inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-espresso transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Grills &amp; Suya</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-category="soups" class="category-chip shrink-0 inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-espresso transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Soups</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-category="sides" class="category-chip shrink-0 inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-espresso transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Sides &amp; Drinks</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Food Cards Grid -->
+      <section aria-label="Available dishes" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 items-stretch" id="menu-grid">
+
+        <!-- Card 1: Party Jollof & Chicken -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="rice" data-name="Party Jollof &amp; Chicken" data-price="5500" class="meal-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGm-8Nfl04gAXWjLPwUielp1juuPB9DsxAfIOnrsADib0RbWEtlsgdwJaq9O_0fQfI0P_CsbbLLCrx17N0dPck7v44NdGt2_vAtrjVETZDyoIoe1gv5gHqp-EPa83ObA5V41W0qeKzZc6gjvBkblxD_gu3_EOOsiK3ZycpTX1mKNsPJNU6yHZuO8z0Fkp5R5EFDkIoc9a57vnqVI_qblXR7Om26mvDNZQQ7dLC24odwxvWjbQkBu0" alt="Smoky Nigerian party Jollof rice with charred grilled chicken and fried plantain" class="h-full w-full object-cover">
+              <span class="absolute top-3 left-3 rounded-full bg-light-surface-container-lowest px-2.5 py-1 font-label text-label-sm text-success border border-light-outline-variant" data-design-text-token="label-sm">
+                8 plates left
+              </span>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Party Jollof &amp; Chicken</h2>
+                <span class="shrink-0 font-mono text-title-md tabular-nums text-light-primary" data-design-text-token="mono-md">₦5,500</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Firewood-kissed basmati jollof served with peppered grilled chicken thigh and sweet dodo plantain.
+              </p>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-1">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(&#39;Party Jollof &amp; Chicken&#39;, 5500, this)" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-light-primary px-4 py-2.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-[0.98]">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Card 2: Beef Suya Skewers -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="grills" data-name="Beef Suya Skewers" data-price="4200" class="meal-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0jMt9tiXpvG31ZOOb5YGCaYY3FdUnMCzMhainONriTVem0Mf64jur9kij3BQxaArTVWgyJsRnsWME6Rcsxv-ORhPyt_aGWKjrfY4S99GSpOw05ktQ2U5Lp9l2YYWl1I7AryBb0rttlZGGbIrGESiXggQ5IAa4Nbucyh1KKulsLUUF2neXChS65jYC1QWO8oJaLvVvigKROgoN4Rsay6PKhtB5ZuLj5ER9ftbAftY84mw5" alt="Spiced Nigerian beef suya skewers with red onions and tomatoes" class="h-full w-full object-cover">
+              <span class="absolute top-3 left-3 rounded-full bg-warning-container px-2.5 py-1 font-label text-label-sm text-on-warning-container" data-design-text-token="label-sm">
+                Only 4 left
+              </span>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Beef Suya Skewers</h2>
+                <span class="shrink-0 font-mono text-title-md tabular-nums text-light-primary" data-design-text-token="mono-md">₦4,200</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Char-grilled sirloin strips coated in house yaji peanut spice, fresh red onions, and ripe tomatoes.
+              </p>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-1">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(&#39;Beef Suya Skewers&#39;, 4200, this)" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-light-primary px-4 py-2.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-[0.98]">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Card 3: Egusi & Pounded Yam -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="soups" data-name="Egusi &amp; Pounded Yam" data-price="6800" class="meal-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA55noMjJg3xueFVikF-Dom5O6T3XQPvJVC5NAkWFje7Hpf2LuhBBF6-ked94rQ5I7H9rLkVyDxz-KoZHtvaTiYR-fBDvdd8sF5Gn28ieofWiXYbsABy5TuSiEuedZPgbC4nrTQkiAHmOLBO2PquUNl9xHpk3QXEAmXBHni0i0_CLA1Jnze1PjOkw1Ls_Ha1Vx-eRKc2FvVKSjaQlKj0pbzZwa93t392Dxtx-AaJKmTevd9qlmMIIeshRc" alt="Nigerian Egusi melon seed soup with assorted beef beside smooth pounded yam" class="h-full w-full object-cover">
+              <span class="absolute top-3 left-3 rounded-full bg-light-surface-container-lowest px-2.5 py-1 font-label text-label-sm text-success border border-light-outline-variant" data-design-text-token="label-sm">
+                11 plates left
+              </span>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Egusi &amp; Pounded Yam</h2>
+                <span class="shrink-0 font-mono text-title-md tabular-nums text-light-primary" data-design-text-token="mono-md">₦6,800</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Slow-simmered melon seed soup with stockfish, tender beef, and pumpkin leaves, paired with smooth pounded yam.
+              </p>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-1">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(&#39;Egusi &amp; Pounded Yam&#39;, 6800, this)" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-light-primary px-4 py-2.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-[0.98]">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Card 4: Catfish Pepper Soup (SOLD OUT) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="soups" data-name="Catfish Pepper Soup" data-price="7500" class="meal-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-HVP5UyOUwkc75rsSKXXuvVRZpM1vCJs63Bfb7PAXwZK-cUxRWN2-Ox6hOTlkshid4NKjLopaIFenf2NZc3tAArfnOqhrr7ertNm_o9QjZvb3e7UDkSukdL3gQNbwI9kRk-gbwhOR-02oCT3I77cvLAUQOvo6cFfrJKLyLQsqJpa9xUpXxkXlI6BtVLb2D4CUpgwcLtcPSBjcXRmpTWN2drso5U2bcaUKmg9dr9b7kaYcx9Z8hUplbH9v9bg" alt="Steaming Nigerian catfish pepper soup with scent leaves" class="h-full w-full object-cover grayscale">
+              <span class="absolute top-3 left-3 rounded-full bg-light-error px-3 py-1 font-label text-label-sm text-light-on-error" data-design-text-token="label-sm">
+                Sold Out
+              </span>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Catfish Pepper Soup</h2>
+                <span class="shrink-0 font-mono text-title-md tabular-nums text-light-on-surface-variant" data-design-text-token="mono-md">₦7,500</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Fresh point-and-kill catfish simmered in aromatic calabash nutmeg broth with scent leaves and boiled yam.
+              </p>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-1">
+            <!-- COMPONENT: button-primary-disabled -->
+            <button data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="w-full inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-md bg-light-surface-container-high px-4 py-2.5 text-light-on-surface-variant">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Sold Out Today</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Card 5: Ofada & Ayamase Stew -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="rice" data-name="Ofada &amp; Ayamase Stew" data-price="6200" class="meal-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJca1ECJ3Q7wV7npHALDNmlkIuuBs1fh6x8m_5IBCDgacrZNw3ND3bGkcs6LTC4v1RCbkemzi0xEsiw2x2Sq_xFsg0jy064C5IDpHmAp4bGamwZNxb5RoefdDM-jvTJk3jJ60Exkw32eSD3jb2hfgHUiZo6R9a4AoqVwJMAB1rN34jRhLVABsbfzBOjnUGCMzUBjxSZ1SC27W5lrmjraVEEX7niwnw801XvT-l-ugnXexFWo6DwQ" alt="Nigerian Ofada rice served with green Ayamase stew and boiled egg" class="h-full w-full object-cover">
+              <span class="absolute top-3 left-3 rounded-full bg-light-surface-container-lowest px-2.5 py-1 font-label text-label-sm text-success border border-light-outline-variant" data-design-text-token="label-sm">
+                6 plates left
+              </span>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Ofada &amp; Ayamase Stew</h2>
+                <span class="shrink-0 font-mono text-title-md tabular-nums text-light-primary" data-design-text-token="mono-md">₦6,200</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Unpolished local Ofada rice with spicy bleached-palm green pepper stew, assorted beef, and boiled egg.
+              </p>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-1">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(&#39;Ofada &amp; Ayamase Stew&#39;, 6200, this)" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-light-primary px-4 py-2.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-[0.98]">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Card 6: Zobo & Puff-Puff Box -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="sides" data-name="Zobo &amp; Puff-Puff Box" data-price="2500" class="meal-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeQjLK744WuF0gwwUDM-ZDNkM_cxpVAE37LL6A8vlRveHz-18Ge0nc5uCgRsxYkW7odE4hDAga9OsJxpPQGvoBaHM0ksnZEdRPn5Kqm1PEbRBt3-50SXqMZu9RNrUIchGvcmfGRUrpFygf0s8wXYbiP1g1x59fgSMpUc-j9GPdi33Rrqq_YVtsbeg381vudSwjIwHp6ODRn5T4oXch-2ex6x5bkCFNgDLjd8zi9lOXlIRajDZI5XKq" alt="Chilled hibiscus Zobo drink beside golden Nigerian puff-puff" class="h-full w-full object-cover">
+              <span class="absolute top-3 left-3 rounded-full bg-light-surface-container-lowest px-2.5 py-1 font-label text-label-sm text-success border border-light-outline-variant" data-design-text-token="label-sm">
+                15 boxes left
+              </span>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="font-title text-title-lg text-espresso" data-design-text-token="title-lg">Zobo &amp; Puff-Puff Box</h2>
+                <span class="shrink-0 font-mono text-title-md tabular-nums text-light-primary" data-design-text-token="mono-md">₦2,500</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Spiced pineapple-hibiscus Zobo paired with 6 warm, pillowy golden puff-puff balls.
+              </p>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-1">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(&#39;Zobo &amp; Puff-Puff Box&#39;, 2500, this)" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-light-primary px-4 py-2.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-[0.98]">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- Empty Search State (Hidden by default) -->
+      <div id="no-results" class="hidden rounded-lg border border-light-outline-variant bg-light-surface-container-low p-8 text-center flex-col items-center gap-2">
+        <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant" aria-hidden="true">restaurant_menu</span>
+        <p class="font-title text-title-md text-espresso" data-design-text-token="title-md">No matching dishes right now</p>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Try another search or switch back to All Meals.</p>
+      </div>
+    </main>
+
+    <!-- Sticky Bottom Cart Summary Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-40 px-4 pb-4 pt-2 pointer-events-none">
+      <div class="max-w-5xl mx-auto pointer-events-auto">
+        <a href="../shopping-cart/ShoppingCart.html" class="flex items-center justify-between gap-4 rounded-xl bg-espresso px-4 py-3.5 text-on-espresso shadow-lg border border-espresso-soft transition-transform duration-state-change hover:bg-espresso-soft">
+          <div class="flex items-center gap-3">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-light-primary text-light-on-primary font-mono text-label-lg tabular-nums" id="sticky-cart-count" data-design-text-token="label-lg">2</span>
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-on-espresso" data-design-text-token="label-md">Your Order</span>
+              <span class="font-mono text-title-md tabular-nums text-on-espresso" id="sticky-cart-total" data-design-text-token="mono-md">₦9,700</span>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1.5 rounded-md bg-light-primary px-4 py-2 font-label text-label-lg text-light-on-primary" data-design-text-token="label-lg">
+            <span>View Cart</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    let cartCount = 2;
+    let cartTotal = 9700;
+
+    function formatNaira(amount) {
+      return '\u20A6' + amount.toLocaleString('en-NG');
+    }
+
+    function addToCart(name, price, btn) {
+      cartCount += 1;
+      cartTotal += price;
+      document.getElementById('header-cart-count').textContent = cartCount;
+      document.getElementById('sticky-cart-count').textContent = cartCount;
+      document.getElementById('sticky-cart-total').textContent = formatNaira(cartTotal);
+
+      const labelSpan = btn.querySelector('span[data-design-text-token="label-lg"]');
+      const original = labelSpan.textContent;
+      labelSpan.textContent = 'Added to Cart';
+      setTimeout(() => {
+        labelSpan.textContent = original;
+      }, 900);
+    }
+
+    const searchInput = document.getElementById('meal-search');
+    const chips = document.querySelectorAll('.category-chip');
+    const cards = document.querySelectorAll('.meal-card');
+    const noResults = document.getElementById('no-results');
+    let activeCategory = 'all';
+
+    function filterMenu() {
+      const query = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const cat = card.dataset.category;
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCategory === 'all' || cat === activeCategory;
+        const matchesQuery = !query || text.includes(query);
+        if (matchesCat && matchesQuery) {
+          card.classList.remove('hidden');
+          visible += 1;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      if (visible === 0) {
+        noResults.classList.remove('hidden');
+        noResults.classList.add('flex');
+      } else {
+        noResults.classList.add('hidden');
+        noResults.classList.remove('flex');
+      }
+    }
+
+    searchInput.addEventListener('input', filterMenu);
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        activeCategory = chip.dataset.category;
+        chips.forEach(c => {
+          const isSelected = c === chip;
+          c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          if (isSelected) {
+            c.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-espresso');
+            c.classList.add('bg-espresso', 'text-on-espresso');
+          } else {
+            c.classList.remove('bg-espresso', 'text-on-espresso');
+            c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-espresso');
+          }
+        });
+        filterMenu();
+      });
+    });
+  </script>
+
+
+</body></html>
