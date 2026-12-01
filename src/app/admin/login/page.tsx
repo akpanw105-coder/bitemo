@@ -8,11 +8,9 @@ import Link from "next/link";
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const defaultEmail = process.env.NEXT_PUBLIC_DEMO_ADMIN_EMAIL || "admin@bitemo.ng";
-  const defaultPassword = process.env.NEXT_PUBLIC_DEMO_ADMIN_PASSWORD || "Password123!";
 
-  const [email, setEmail] = useState(defaultEmail);
-  const [password, setPassword] = useState(defaultPassword);
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);

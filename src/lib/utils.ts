@@ -4,7 +4,7 @@ export function formatNaira(amount: number): string {
 
 export const DEFAULT_DELIVERY_FEE = 1500;
 
-export const WHATSAPP_PHONE = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || "2348012345678";
+export const WHATSAPP_PHONE = "2348012345678";
 
 export const FALLBACK_MEAL_IMAGE = "/images/fallback-meal.webp";
 
